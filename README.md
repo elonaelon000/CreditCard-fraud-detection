@@ -99,6 +99,10 @@ CreditCard-fraud-detection/
 - **Average precision (AP):** Summary of precision-recall ranking quality, more informative than raw accuracy for this class imbalance. AP is a discrete summary, not necessarily the trapezoidal PR-AUC.
 - **False negatives:** Fraud transactions missed by the model. **False positives:** Legitimate transactions incorrectly flagged.
 
+## Presentation materials
+
+A nine-slide editable PowerPoint accompanies the project download. It deliberately contains **no invented model results**. Use [`docs/presentation_guide.md`](docs/presentation_guide.md) for a seven-minute talk outline and question-and-answer preparation. After executing the real dataset, replace the Results slide placeholders with test metrics and `artifacts/test_confusion_matrix.png`.
+
 ## Important limitations
 
 The dataset is historical (2013), covers only two days, contains anonymized PCA components, and lacks cardholder/business context. Chronological row splits are more realistic than random mixing but **cannot prevent customer/entity leakage** because no account identifiers are provided. Exact deduplication is a methodological choice that changes sample prevalence. Class-weighted models may yield *uncalibrated* scores, so do not treat them as reliable fraud probabilities without further calibration. No fairness, security, deployment, or real-world cost evaluation has been completed. **This is not an operational fraud-detector.**
