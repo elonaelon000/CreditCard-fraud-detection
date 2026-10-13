@@ -1,6 +1,6 @@
 # Seven-minute presentation guide
 
-The optional companion slide deck can be downloaded from this conversation. It deliberately leaves evaluation results blank until `python scripts/train.py` is run against the real Kaggle/ULB CSV.
+An editable companion slide deck is provided separately with the project download. This guide also works independently. The deck deliberately leaves evaluation results blank until `python scripts/train.py` is run against the real Kaggle/ULB CSV.
 
 | Slide | Time | What to say |
 | --- | --- | --- |
