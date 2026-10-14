@@ -2,7 +2,6 @@
 
 **A reproducible, educational comparison of Logistic Regression and Random Forest for detecting rare fraudulent transactions.**
 
-> **Project status:** The pipeline, tests, and Streamlit dashboard are implemented. **Real-dataset model metrics are not published yet**: first download `creditcard.csv` and run the experiment. The repository does not claim unverified accuracy scores.
 
 ## Research question
 
