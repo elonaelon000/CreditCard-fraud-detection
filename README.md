@@ -27,7 +27,16 @@ python -m pip install -r requirements.txt
 python scripts/train.py
 ```
 
-4. Generated results will appear in **`artifacts/`**:
+The training script also accepts explicit input and output locations:
+
+```bash
+python scripts/train.py --help
+python scripts/train.py --data /path/to/creditcard.csv --output /path/to/local-results
+```
+
+Replace the example paths with real local paths. Separate output directories let you preserve previous experiment artifacts rather than writing a new run into the same directory. The default `data/raw/` and `artifacts/` contents are ignored by Git; keep any custom locations outside the repository or explicitly ignore them too. Do not publish the source dataset or per-transaction outputs.
+
+4. Generated results will appear in **`artifacts/`** when using the default output location:
 
 | File | Meaning |
 | --- | --- |
@@ -44,7 +53,7 @@ For the optional interactive dashboard, run:
 streamlit run app.py
 ```
 
-It shows setup instructions until *real* experiment artifacts exist; it never invents performance statistics.
+It shows setup instructions until *real* experiment artifacts exist; it never invents performance statistics. The dashboard reads from the default `artifacts/` directory, not the custom `--output` location. To use the dashboard, run the experiment with the default output path.
 
 ## Run in Google Colab
 
